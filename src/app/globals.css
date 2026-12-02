@@ -1,1 +1,7 @@
 @import "tailwindcss";
+
+body {
+  font-family: "Pretendard Variable", Pretendard, -apple-system,
+    BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+  background: linear-gradient(160deg, #fdf6ee 0%, #fde8d0 100%);
+}
