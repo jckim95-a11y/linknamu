@@ -5,9 +5,9 @@ const profile = {
 };
 
 const links = [
-  { title: "🐉 깃허브", url: "https://github.com/jckim95-a11y" },
+  { title: "⚧️ 깃허브", url: "https://github.com/jckim95-a11y" },
   { title: "🐂 블로그", url: "https://blog.example.com" },
-  { title: "🐘 이메일", url: "mailto:jckim95@gmail.com" },
+  { title: "📧 이메일", url: "mailto:jckim95@gmail.com" },
 ];
 
 export default function Home() {
