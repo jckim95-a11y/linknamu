@@ -41,7 +41,7 @@ export default function Home() {
           <img
             src={profile.image}
             alt={profile.name}
-            className="h-28 w-28 rounded-full object-cover ring-4 ring-white/70 shadow-lg"
+            className="h-28 w-28 rounded-full object-cover object-[center_20%] ring-4 ring-white/70 shadow-lg"
           />
           <h1 className="mt-5 text-2xl font-bold text-gray-800">
             {profile.name}
